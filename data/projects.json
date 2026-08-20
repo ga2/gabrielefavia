@@ -1,0 +1,112 @@
+{
+  "projects": [
+    {
+      "id": "EXP-001",
+      "title": {
+        "en": "Shader playground",
+        "it": "Playground shader"
+      },
+      "summary": {
+        "en": "Small WebGL scenes for testing noise, light and color.",
+        "it": "Piccole scene WebGL per testare rumore, luce e colori."
+      },
+      "description": {
+        "en": "Replace this sample with a real experiment. The card shows a GIF, a live page link and files on the repo.",
+        "it": "Sostituisci questo esempio con un esperimento vero. La scheda mostra una GIF, un link alla pagina live e file sul repo."
+      },
+      "tags": ["webgl", "graphics"],
+      "date": "2026-08",
+      "status": "wip",
+      "links": {
+        "demo": "https://example.com",
+        "repo": "https://github.com/gafavia"
+      },
+      "files": [
+        {
+          "label": "main.js",
+          "kind": {
+            "en": "source",
+            "it": "sorgente"
+          },
+          "url": "https://github.com/gafavia"
+        },
+        {
+          "label": "README.md",
+          "kind": "docs",
+          "url": "https://github.com/gafavia"
+        }
+      ],
+      "media": {
+        "type": "gif",
+        "src": "assets/previews/placeholder.gif",
+        "poster": "assets/previews/shader.svg",
+        "alt": {
+          "en": "Animated preview",
+          "it": "Anteprima animata"
+        }
+      }
+    },
+    {
+      "id": "EXP-002",
+      "title": {
+        "en": "Automation script",
+        "it": "Script di automazione"
+      },
+      "summary": {
+        "en": "Terminal utility, no UI, with files downloadable from GitHub.",
+        "it": "Utility da terminale, senza UI, con file scaricabili da GitHub."
+      },
+      "description": {
+        "en": "Useful when the experiment is just code: no web demo, only a file list and maybe a terminal screenshot or video.",
+        "it": "Utile quando l’esperimento è solo codice: niente demo web, solo elenco file e magari uno screen o un video del terminale."
+      },
+      "tags": ["python", "cli"],
+      "date": "2026-07",
+      "status": "done",
+      "links": {
+        "repo": "https://github.com/gafavia"
+      },
+      "files": [
+        {
+          "label": "automate.py",
+          "kind": "python",
+          "url": "https://github.com/gafavia"
+        }
+      ],
+      "media": {
+        "type": "image",
+        "src": "assets/previews/terminal.svg",
+        "alt": {
+          "en": "Terminal placeholder",
+          "it": "Placeholder terminale"
+        }
+      }
+    },
+    {
+      "id": "EXP-003",
+      "title": {
+        "en": "Video walkthrough",
+        "it": "Walkthrough video"
+      },
+      "summary": {
+        "en": "Card with a player: local MP4, GIF, YouTube or Vimeo.",
+        "it": "Scheda con player: MP4 locale, GIF, YouTube o Vimeo."
+      },
+      "description": {
+        "en": "In media.src you can put a file in assets/previews/, a GitHub raw URL, or a YouTube/Vimeo link.",
+        "it": "In media.src puoi mettere un file in assets/previews/, un URL raw di GitHub, oppure un link YouTube/Vimeo."
+      },
+      "tags": ["video", "docs"],
+      "date": "2026-06",
+      "status": "archived",
+      "links": {
+        "demo": "https://example.com"
+      },
+      "files": [],
+      "media": {
+        "type": "youtube",
+        "src": "https://www.youtube.com/watch?v=aqz-KE-bpKQ"
+      }
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600">
+  <rect width="960" height="600" fill="#101218"/>
+  <rect x="48" y="48" width="864" height="504" rx="18" fill="#0b0c0e" stroke="#2a2e38"/>
+  <circle cx="84" cy="88" r="7" fill="#d6ff4b"/>
+  <circle cx="108" cy="88" r="7" fill="#6f8cff"/>
+  <text x="80" y="170" fill="#9a9488" font-family="ui-monospace, monospace" font-size="22">~/lab</text>
+  <text x="80" y="220" fill="#d6ff4b" font-family="ui-monospace, monospace" font-size="22">$ python automate.py --dry-run</text>
+  <text x="80" y="270" fill="#ece7dc" font-family="ui-monospace, monospace" font-size="22">ok  12 files processed</text>
+</svg>

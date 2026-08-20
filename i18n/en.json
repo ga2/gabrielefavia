@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "{name} — Experiments",
+    "description": "Personal lab of programming and software experiments."
+  },
+  "nav": {
+    "experiments": "Experiments",
+    "info": "Info",
+    "github": "GitHub",
+    "language": "Language"
+  },
+  "hero": {
+    "kicker": "// personal sandbox",
+    "titleBefore": "Experiments in",
+    "titleAccent": "code",
+    "titleAfter": "and software.",
+    "lede": "A modular showcase for trials, tools, scripts and prototypes. Each card can open a demo, GitHub files, and a video or GIF preview.",
+    "countOne": "{n} experiment",
+    "countMany": "{n} experiments",
+    "hosted": "GitHub Pages"
+  },
+  "lab": {
+    "archive": "Archive",
+    "filters": "Filter by tag",
+    "all": "all",
+    "empty": "No experiments for this filter."
+  },
+  "about": {
+    "title": "How it works",
+    "body": "Projects live in data/projects.json. Add an object, push, and the grid updates. No build, no framework.",
+    "demoTitle": "Web demo",
+    "demoBody": "Optional link to a page or the project’s GitHub Pages.",
+    "filesTitle": "Files",
+    "filesBody": "List of blobs/raw files on GitHub (scripts, notebooks, assets).",
+    "mediaTitle": "Media",
+    "mediaBody": "MP4/WebM video, GIF, or YouTube/Vimeo.",
+    "coursesTitle": "Courses I've taken",
+    "coursesBody": "Archive of courses and certificates, grouped by issuer (Coursera, Udemy, companies, …)."
+  },
+  "courses": {
+    "meta": {
+      "title": "{name} — Courses",
+      "description": "Courses and certificates, grouped by issuer."
+    },
+    "kicker": "// learning log",
+    "title": "Courses I've taken",
+    "lede": "Courses, specializations and certificates. Add issuers and items in data/courses.json; each group can show a PNG, JPG or SVG logo.",
+    "countOne": "{n} course or certificate",
+    "countMany": "{n} courses and certificates",
+    "empty": "No courses or certificates yet.",
+    "credential": "View credential",
+    "issuerSite": "Issuer site",
+    "back": "← Lab",
+    "kind": {
+      "course": "Course",
+      "certificate": "Certificate",
+      "specialization": "Specialization"
+    }
+  },
+  "footer": {
+    "copy": "© {year} {name} · hosted on GitHub Pages",
+    "top": "↑ top"
+  },
+  "modal": {
+    "close": "Close",
+    "openPage": "Open page",
+    "repository": "Repository",
+    "noPreview": "No preview",
+    "preview": "Preview",
+    "fileFallback": "file"
+  },
+  "status": {
+    "done": "done",
+    "wip": "in progress",
+    "archived": "archive"
+  }
+}

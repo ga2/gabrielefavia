@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Courses and certificates, grouped by issuer." />
+    <title>GaFavia Lab — Courses</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="./">
+        <span class="logo-mark">◈</span>
+        <span class="logo-text" data-site-name>Lab</span>
+      </a>
+      <div class="header-end">
+        <nav class="nav">
+          <a href="./#experiments" data-i18n="nav.experiments">Experiments</a>
+          <a href="./#info" data-i18n="nav.info">Info</a>
+          <a data-github-profile href="#" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
+          <a class="nav-link nav-link--linkedin" href="https://www.linkedin.com/in/gabriele-favia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <span class="nav-link__icon" aria-hidden="true">in</span>
+            <span>LinkedIn</span>
+          </a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="nav.language"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero hero-courses">
+        <p class="kicker" data-i18n="courses.kicker">// learning log</p>
+        <h1 data-i18n="courses.title">Courses I've taken</h1>
+        <p class="lede" data-i18n="courses.lede">
+          Courses, specializations and certificates. Add issuers and items in data/courses.json;
+          each group can show a PNG, JPG or SVG logo.
+        </p>
+        <div class="hero-meta">
+          <span id="credential-count">0 courses and certificates</span>
+          <span class="dot"></span>
+          <a href="./" data-i18n="courses.back">← Lab</a>
+        </div>
+      </section>
+
+      <section class="issuers" id="issuers" aria-live="polite"></section>
+      <p class="empty" id="empty-state" hidden>No courses or certificates yet.</p>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.copy"></p>
+      <a href="#top" class="to-top" data-i18n="footer.top">↑ top</a>
+    </footer>
+
+    <script src="js/config.js"></script>
+    <script src="js/courses.js" type="module"></script>
+  </body>
+</html>

@@ -1,0 +1,77 @@
+{
+  "meta": {
+    "title": "{name} — Esperimenti",
+    "description": "Laboratorio personale di esperimenti in programmazione e software."
+  },
+  "nav": {
+    "experiments": "Esperimenti",
+    "info": "Info",
+    "github": "GitHub",
+    "language": "Lingua"
+  },
+  "hero": {
+    "kicker": "// sandbox personale",
+    "titleBefore": "Esperimenti in",
+    "titleAccent": "codice",
+    "titleAfter": "e software.",
+    "lede": "Una vetrina modulare per prove, tool, script e prototipi. Ogni scheda può aprire una demo, file su GitHub e un’anteprima video o GIF.",
+    "countOne": "{n} esperimento",
+    "countMany": "{n} esperimenti",
+    "hosted": "GitHub Pages"
+  },
+  "lab": {
+    "archive": "Archivio",
+    "filters": "Filtra per tag",
+    "all": "tutti",
+    "empty": "Nessun esperimento per questo filtro."
+  },
+  "about": {
+    "title": "Come funziona",
+    "body": "I progetti vivono in data/projects.json. Aggiungi un oggetto, fai push, e la griglia si aggiorna. Niente build, niente framework.",
+    "demoTitle": "Demo web",
+    "demoBody": "Link opzionale a una pagina o GitHub Pages del progetto.",
+    "filesTitle": "File",
+    "filesBody": "Elenco di blob/raw su GitHub (script, notebook, asset).",
+    "mediaTitle": "Media",
+    "mediaBody": "Video MP4/WebM, GIF, oppure YouTube/Vimeo.",
+    "coursesTitle": "I corsi che ho seguito",
+    "coursesBody": "Archivio di corsi e certificati, raggruppati per ente (Coursera, Udemy, aziende, …)."
+  },
+  "courses": {
+    "meta": {
+      "title": "{name} — Corsi",
+      "description": "Corsi e certificati, raggruppati per ente."
+    },
+    "kicker": "// diario di apprendimento",
+    "title": "I corsi che ho seguito",
+    "lede": "Corsi, specializzazioni e certificati. Aggiungi enti e voci in data/courses.json; ogni gruppo può mostrare un logo PNG, JPG o SVG.",
+    "countOne": "{n} corso o certificato",
+    "countMany": "{n} corsi e certificati",
+    "empty": "Nessun corso o certificato.",
+    "credential": "Vedi credenziale",
+    "issuerSite": "Sito dell’ente",
+    "back": "← Lab",
+    "kind": {
+      "course": "Corso",
+      "certificate": "Certificato",
+      "specialization": "Specializzazione"
+    }
+  },
+  "footer": {
+    "copy": "© {year} {name} · hostato su GitHub Pages",
+    "top": "↑ alto"
+  },
+  "modal": {
+    "close": "Chiudi",
+    "openPage": "Apri pagina",
+    "repository": "Repository",
+    "noPreview": "Nessuna anteprima",
+    "preview": "Anteprima",
+    "fileFallback": "file"
+  },
+  "status": {
+    "done": "completato",
+    "wip": "in corso",
+    "archived": "archivio"
+  }
+}

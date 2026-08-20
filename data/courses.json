@@ -1,0 +1,91 @@
+{
+  "issuers": [
+    {
+      "id": "coursera",
+      "name": "Coursera",
+      "logo": "assets/basics/logo-coursera.svg",
+      "url": "https://www.coursera.org",
+      "items": [
+        {
+          "id": "CRS-001",
+          "kind": "specialization",
+          "title": {
+            "en": "Google Data Analytics",
+            "it": "Google Data Analytics"
+          },
+          "summary": {
+            "en": "Replace this sample with a real specialization or course.",
+            "it": "Sostituisci questo esempio con una specializzazione o un corso vero."
+          },
+          "date": "2025-11",
+          "credentialUrl": "https://www.coursera.org",
+          "skills": ["sql", "tableau", "r"]
+        },
+        {
+          "id": "CRS-002",
+          "kind": "course",
+          "title": {
+            "en": "Python for Everybody",
+            "it": "Python for Everybody"
+          },
+          "summary": {
+            "en": "Introductory Python course. Put the credential URL in credentialUrl.",
+            "it": "Corso introduttivo di Python. Metti l’URL della credenziale in credentialUrl."
+          },
+          "date": "2024-06",
+          "credentialUrl": "https://www.coursera.org",
+          "skills": ["python"]
+        }
+      ]
+    },
+    {
+      "id": "udemy",
+      "name": "Udemy",
+      "logo": "assets/basics/logo-udemy.svg",
+      "url": "https://www.udemy.com",
+      "items": [
+        {
+          "id": "UDM-001",
+          "kind": "course",
+          "title": {
+            "en": "The Complete Web Developer",
+            "it": "The Complete Web Developer"
+          },
+          "summary": {
+            "en": "Sample Udemy course. Add as many items as you want under this issuer.",
+            "it": "Corso Udemy di esempio. Aggiungi quante voci vuoi sotto questo ente."
+          },
+          "date": "2023-09",
+          "credentialUrl": "https://www.udemy.com",
+          "skills": ["html", "css", "javascript"]
+        }
+      ]
+    },
+    {
+      "id": "company-x",
+      "name": {
+        "en": "Company X",
+        "it": "Azienda X"
+      },
+      "logo": "assets/basics/logo-placeholder.svg",
+      "url": "",
+      "items": [
+        {
+          "id": "CMP-001",
+          "kind": "certificate",
+          "title": {
+            "en": "Internal security awareness",
+            "it": "Security awareness interno"
+          },
+          "summary": {
+            "en": "Example of a certificate issued by a company. Swap the placeholder logo for a PNG, JPG or SVG.",
+            "it": "Esempio di certificato emesso da un’azienda. Sostituisci il logo placeholder con un PNG, JPG o SVG."
+          },
+          "date": "2026-01",
+          "credentialUrl": "",
+          "skills": ["security"]
+        }
+      ]
+    }
+  ]
+}

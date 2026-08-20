@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Personal lab of programming and software experiments." />
+    <title>GaFavia Lab</title>
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Syne:wght@500;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <div class="noise" aria-hidden="true"></div>
+
+    <header class="site-header">
+      <a class="logo" href="./">
+        <span class="logo-mark">◈</span>
+        <span class="logo-text" data-site-name>Lab</span>
+      </a>
+      <div class="header-end">
+        <nav class="nav">
+          <a href="#experiments" data-i18n="nav.experiments">Experiments</a>
+          <a href="#info" data-i18n="nav.info">Info</a>
+          <a data-github-profile href="#" target="_blank" rel="noopener noreferrer" data-i18n="nav.github">GitHub</a>
+          <a class="nav-link nav-link--linkedin" href="https://www.linkedin.com/in/gabriele-favia/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+            <span class="nav-link__icon" aria-hidden="true">in</span>
+            <span>LinkedIn</span>
+          </a>
+        </nav>
+        <div class="lang-switch" id="lang-switch" role="group" data-i18n-aria="nav.language"></div>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="kicker" data-i18n="hero.kicker">// personal sandbox</p>
+        <h1>
+          <span data-i18n="hero.titleBefore">Experiments in</span><br />
+          <em data-i18n="hero.titleAccent">code</em>
+          <span data-i18n="hero.titleAfter">and software.</span>
+        </h1>
+        <p class="lede" data-i18n="hero.lede">
+          A modular showcase for trials, tools, scripts and prototypes. Each card can
+          open a demo, GitHub files, and a video or GIF preview.
+        </p>
+        <div class="hero-meta">
+          <span id="experiment-count">0 experiments</span>
+          <span class="dot"></span>
+          <span data-i18n="hero.hosted">GitHub Pages</span>
+        </div>
+      </section>
+
+      <section id="experiments" class="lab">
+        <div class="lab-toolbar">
+          <h2 data-i18n="lab.archive">Archive</h2>
+          <div class="filters" id="filters" role="tablist" aria-label="Filter by tag"></div>
+        </div>
+        <div class="grid" id="project-grid"></div>
+        <p class="empty" id="empty-state" hidden>No experiments for this filter.</p>
+        <a class="courses-cta" href="courses.html">
+          <span class="courses-cta__mark" aria-hidden="true">+</span>
+          <span class="courses-cta__copy">
+            <strong data-i18n="about.coursesTitle">Courses I've taken</strong>
+            <span data-i18n="about.coursesBody">Archive of courses and certificates, grouped by issuer.</span>
+          </span>
+          <span class="courses-cta__go" aria-hidden="true">→</span>
+        </a>
+      </section>
+
+      <section id="info" class="about">
+        <div>
+          <h2 data-i18n="about.title">How it works</h2>
+          <p data-i18n="about.body">
+            Projects live in data/projects.json. Add an object, push, and the grid updates. No build, no framework.
+          </p>
+        </div>
+        <ul class="about-list">
+          <li>
+            <strong data-i18n="about.demoTitle">Web demo</strong>
+            <span data-i18n="about.demoBody">Optional link to a page or the project’s GitHub Pages.</span>
+          </li>
+          <li>
+            <strong data-i18n="about.filesTitle">Files</strong>
+            <span data-i18n="about.filesBody">List of blobs/raw files on GitHub (scripts, notebooks, assets).</span>
+          </li>
+          <li>
+            <strong data-i18n="about.mediaTitle">Media</strong>
+            <span data-i18n="about.mediaBody">MP4/WebM video, GIF, or YouTube/Vimeo.</span>
+          </li>
+        </ul>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p data-i18n="footer.copy"></p>
+      <a href="#top" class="to-top" data-i18n="footer.top">↑ top</a>
+    </footer>
+
+    <dialog class="modal" id="project-modal">
+      <article class="modal-card">
+        <button class="close" type="button" data-close data-i18n-aria="modal.close" aria-label="Close">✕</button>
+        <div class="media-stage" id="modal-media"></div>
+        <header class="modal-head">
+          <p class="exp-id" id="modal-id"></p>
+          <h2 id="modal-title"></h2>
+          <p class="modal-desc" id="modal-desc"></p>
+          <div class="tag-row" id="modal-tags"></div>
+        </header>
+        <div class="modal-actions" id="modal-actions"></div>
+        <div class="file-list" id="modal-files"></div>
+      </article>
+    </dialog>
+
+    <script src="js/config.js"></script>
+    <script src="js/app.js" type="module"></script>
+  </body>
+</html>
