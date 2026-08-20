@@ -26,10 +26,10 @@
     "empty": "No experiments for this filter."
   },
   "about": {
-    "title": "How it works",
-    "body": "Projects live in data/projects.json. Add an object, push, and the grid updates. No build, no framework.",
-    "demoTitle": "Web demo",
-    "demoBody": "Optional link to a page or the project’s GitHub Pages.",
+    "title": "About me",
+    "body": "I feel like a Swiss Army knife; I love problem solving. I explore everything that's stimulating, both in IT and beyond.",
+    "demoTitle": "Why",
+    "demoBody": "I use this page as my showroom where I like to post new ideas or the results of what I learn.",
     "filesTitle": "Files",
     "filesBody": "List of blobs/raw files on GitHub (scripts, notebooks, assets).",
     "mediaTitle": "Media",
@@ -44,7 +44,7 @@
     },
     "kicker": "// learning log",
     "title": "Courses I've taken",
-    "lede": "Courses, specializations and certificates. Add issuers and items in data/courses.json; each group can show a PNG, JPG or SVG logo.",
+    "lede": "Courses, specializations and certificates. If I were a boy scout, these would probably be my medals.",
     "countOne": "{n} course or certificate",
     "countMany": "{n} courses and certificates",
     "empty": "No courses or certificates yet.",

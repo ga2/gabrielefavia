@@ -26,10 +26,10 @@
     "empty": "Nessun esperimento per questo filtro."
   },
   "about": {
-    "title": "Come funziona",
-    "body": "I progetti vivono in data/projects.json. Aggiungi un oggetto, fai push, e la griglia si aggiorna. Niente build, niente framework.",
-    "demoTitle": "Demo web",
-    "demoBody": "Link opzionale a una pagina o GitHub Pages del progetto.",
+    "title": "Su di me",
+    "body": "Mi sento un coltellino svizzero, amo il problem solving. Esploro tutto ciò che può essere stimolante nel campo dell'informatica e non.",
+    "demoTitle": "Perché",
+    "demoBody": "Utilizzo questa pagina come mio showroom dove mi piace inserire idee nuove o risultati di ciò che apprendo.",
     "filesTitle": "File",
     "filesBody": "Elenco di blob/raw su GitHub (script, notebook, asset).",
     "mediaTitle": "Media",
@@ -44,7 +44,7 @@
     },
     "kicker": "// diario di apprendimento",
     "title": "I corsi che ho seguito",
-    "lede": "Corsi, specializzazioni e certificati. Aggiungi enti e voci in data/courses.json; ogni gruppo può mostrare un logo PNG, JPG o SVG.",
+    "lede": "Corsi, specializzazioni e certificati. Se fossi stato un boyscout, queste sarebbero probabilmente le mie medaglie",
     "countOne": "{n} corso o certificato",
     "countMany": "{n} corsi e certificati",
     "empty": "Nessun corso o certificato.",
