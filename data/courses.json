@@ -8,33 +8,78 @@
       "items": [
         {
           "id": "CRS-001",
-          "kind": "specialization",
+          "kind": "",
           "title": {
-            "en": "Google Data Analytics",
-            "it": "Google Data Analytics"
+            "en": "IBM Data Science Professional Certificate",
+            "it": "IBM Data Science Professional Certificates"
           },
           "summary": {
-            "en": "Replace this sample with a real specialization or course.",
-            "it": "Sostituisci questo esempio con una specializzazione o un corso vero."
+            "en": "In collaboration with IBM",
+            "it": "In collaborazione con IBM"
           },
-          "date": "2025-11",
-          "credentialUrl": "https://www.coursera.org",
-          "skills": ["sql", "tableau", "r"]
+          "date": "",
+          "credentialUrl": "https://coursera.org/share/30f415bcf3544491ca700509b5f55d4e",
+          "skills": []
         },
         {
           "id": "CRS-002",
-          "kind": "course",
+          "kind": "",
           "title": {
-            "en": "Python for Everybody",
-            "it": "Python for Everybody"
+            "en": "Blockchain",
+            "it": "Blockchain"
           },
           "summary": {
-            "en": "Introductory Python course. Put the credential URL in credentialUrl.",
-            "it": "Corso introduttivo di Python. Metti l’URL della credenziale in credentialUrl."
+            "en": "In collaboration with University of Buffalo.",
+            "it": "In collaborazione con l'Università di Buffalo."
           },
-          "date": "2024-06",
-          "credentialUrl": "https://www.coursera.org",
-          "skills": ["python"]
+          "date": "",
+          "credentialUrl": "https://coursera.org/share/56c8ab3b61487e239755acdcd16892bf",
+          "skills": []
+        },
+        {
+          "id": "CRS-003",
+          "kind": "",
+          "title": {
+            "en": "Engineering Project Management Specialization",
+            "it": "Specializzazione in Project Management per l'Ingegneria"
+          },
+          "summary": {
+            "en": "In collaboration with Rice University.",
+            "it": "In collaborazione con la Rice University."
+          },
+          "date": "",
+          "credentialUrl": "https://coursera.org/share/6bc18d89840451331d8f2d2b0dc1f488",
+          "skills": []
+        },
+        {
+          "id": "CRS-004",
+          "kind": "",
+          "title": {
+            "en": "Big Data Specialization",
+            "it": "Specializzazione in Big Data"
+          },
+          "summary": {
+            "en": "In collaboration with University of California San Diego.",
+            "it": "In collaborazione con la L'Università di California San Diego."
+          },
+          "date": "",
+          "credentialUrl": "https://coursera.org/share/30f415bcf3544491ca700509b5f55d4e",
+          "skills": []
+        },
+        {
+          "id": "CRS-005",
+          "kind": "",
+          "title": {
+            "en": "AI-Powered Business Analysis: Excel, KPIs & GenAI Specialization",
+            "it": "Analisi aziendale basata sull'intelligenza artificiale: specializzazione in Excel, KPI e GenAI."
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://coursera.org/share/1860e5d22a3847f92186f49bc58036d5",
+          "skills": []
         }
       ]
     },
@@ -46,44 +91,324 @@
       "items": [
         {
           "id": "UDM-001",
-          "kind": "course",
+          "kind": "",
           "title": {
-            "en": "The Complete Web Developer",
-            "it": "The Complete Web Developer"
+            "en": "3D Modelling with SolidWorks complete course",
+            "it": "Modellazione 3D con SolidWorks corso completo"
           },
           "summary": {
-            "en": "Sample Udemy course. Add as many items as you want under this issuer.",
-            "it": "Corso Udemy di esempio. Aggiungi quante voci vuoi sotto questo ente."
+            "en": "",
+            "it": ""
           },
-          "date": "2023-09",
-          "credentialUrl": "https://www.udemy.com",
-          "skills": ["html", "css", "javascript"]
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-YT1PDPPE/",
+          "skills": []
+        },
+        {
+          "id": "UDM-002",
+          "kind": "",
+          "title": {
+            "en": "Machine Learning with Python: the Practical Course",
+            "it": "Machine Learning con Python: il Corso Pratico"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-8MZVSRQE/",
+          "skills": []
+        },
+        {
+          "id": "UDM-003",
+          "kind": "",
+          "title": {
+            "en": "Illustrator CC 2020 MasterClass",
+            "it": "Illustrator CC 2020 MasterClass"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-f6f4469c-0c7a-43f6-ac8d-7ba7baa24274/",
+          "skills": []
+        },
+        {
+          "id": "UDM-004",
+          "kind": "",
+          "title": {
+            "en": "Python for Computer Vision with OpenCV and Deep Learning",
+            "it": "Python per la Visione Artificiale con OpenCV e Deep Learning."
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-a521f3a3-631b-46cc-8153-f156a1fe110b/",
+          "skills": []
+        },
+        {
+          "id": "UDM-005",
+          "kind": "",
+          "title": {
+            "en": "Deep Learning and Computer Vision: CNN, OpenCV, YOLO, SSD & GANs",
+            "it": "Deep Learning e Visione Artificiale: CNN, OpenCV, YOLO, SSD e GAN"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-4145950b-07e8-45ea-a309-e058ce4b18a2/",
+          "skills": []
+        },
+        {
+          "id": "UDM-006",
+          "kind": "",
+          "title": {
+            "en": "Python for Computer Vision with OpenCV and Deep Learning",
+            "it": "Python per la Visione Artificiale con OpenCV e Deep Learning"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-a521f3a3-631b-46cc-8153-f156a1fe110b/",
+          "skills": []
+        },
+        {
+          "id": "UDM-007",
+          "kind": "",
+          "title": {
+            "en": "End to End Data Science Practicum with KNIME",
+            "it": "Laboratorio pratico completo di Data Science con KNIME"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-9d5f19a8-b8e7-4fc4-a169-797ce0f66935/",
+          "skills": []
+        },
+        {
+          "id": "UDM-008",
+          "kind": "",
+          "title": {
+            "en": "User Experience Design Essentials - Adobe XD UI UX Design",
+            "it": "User Experience Design Essentials - Adobe XD UI UX Design"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-3761e1bc-151a-450c-b461-d3f705a2efc6/",
+          "skills": []
+        },
+        {
+          "id": "UDM-009",
+          "kind": "",
+          "title": {
+            "en": "The Complete Flutter Development Bootcamp with Dart",
+            "it": "Corso intensivo completo di sviluppo Flutter con Dart"
+          },
+          "summary": {
+            "en": "Officially created in collaboration with the Google Flutter team",
+            "it": "Creato ufficialmente in collaborazione con il team Flutter di Google."
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-db7c1242-9246-4a74-820c-14a67b0afec8/",
+          "skills": []
+        },
+        {
+          "id": "UDM-010",
+          "kind": "",
+          "title": {
+            "en": "Autonomous Cars: Deep Learning and Computer Vision in Python",
+            "it": "Auto a guida autonoma: Deep Learning e Visione Artificiale in Python"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-3d9b4aae-2574-4e6e-b57a-e7ad05a79aeb/",
+          "skills": []
         }
       ]
     },
     {
-      "id": "company-x",
+      "id": "aica",
       "name": {
-        "en": "Company X",
-        "it": "Azienda X"
+        "en": "AICA - Italian Association for Computer Science and Automatic Calculation",
+        "it": "AICA - Associazione Italiana per l'Informatica e il Calcolo Automatico"
       },
-      "logo": "assets/basics/logo-placeholder.svg",
+      "logo": "assets/basics/logo-aica.png",
       "url": "",
       "items": [
         {
-          "id": "CMP-001",
+          "id": "AIC-001",
           "kind": "certificate",
           "title": {
-            "en": "Internal security awareness",
-            "it": "Security awareness interno"
+            "en": "ECDL CAD - European Computer Driving Licence for Computer Aided Design",
+            "it": "ECDL CAD - Patente Europea di Informatica per la Progettazione Assistita dal Computer"
           },
           "summary": {
-            "en": "Example of a certificate issued by a company. Swap the placeholder logo for a PNG, JPG or SVG.",
-            "it": "Esempio di certificato emesso da un’azienda. Sostituisci il logo placeholder con un PNG, JPG o SVG."
+            "en": "",
+            "it": ""
           },
-          "date": "2026-01",
+          "date": "",
           "credentialUrl": "",
-          "skills": ["security"]
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "maxon",
+      "name": {
+        "en": "Maxon Computer Ltd.",
+        "it": "Maxon Computer Ltd."
+      },
+      "logo": "assets/basics/logo-maxon.svg",
+      "url": "",
+      "items": [
+        {
+          "id": "AIC-001",
+          "kind": "certificate",
+          "title": {
+            "en": "Cinema 4D R19 Basic Training Certificate",
+            "it": "Attestato di formazione base su Cinema 4D R19"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "assets/certificates/MAXON_Certificate_Gabriele Favia.pdf",
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "myhermes",
+      "name": {
+        "en": "myHermes s.r.l",
+        "it": "myHermes s.r.l"
+      },
+      "logo": "assets/basics/logo-myhermes.jpg",
+      "url": "",
+      "items": [
+        {
+          "id": "MHE-001",
+          "kind": "certificate",
+          "title": {
+            "en": "MATLAB Basic Course",
+            "it": "Corso base di MATLAB"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "",
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "cisco",
+      "name": {
+        "en": "CISCO",
+        "it": "CISCO"
+      },
+      "logo": "assets/basics/logo-cisco.svg",
+      "url": "",
+      "items": [
+        {
+          "id": "CIS-001",
+          "kind": "certificate",
+          "title": {
+            "en": "CISCO IT Essentials: PC Hardware and Software",
+            "it": "Cisco IT Essentials: Hardware e software per PC"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "",
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "edx",
+      "name": {
+        "en": "edX",
+        "it": "edX"
+      },
+      "logo": "assets/basics/logo-edx.svg",
+      "url": "",
+      "items": [
+        {
+          "id": "EDX-001",
+          "kind": "",
+          "title": {
+            "en": "Business Foundations, Business Communications, Introduction to Accounting, Introduction to Marketing, Organizational Behaviour",
+            "it": "Fondamenti di economia aziendale, Comunicazione aziendale, Introduzione alla contabilità, Introduzione al marketing, Comportamento organizzativo"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "",
+          "skills": []
+        },
+        {
+          "id": "EDX-001",
+          "kind": "MicroMaster Program",
+          "title": {
+            "en": "User Experience (UX) Research and Design",
+            "it": "User Experience (UX) Research and Design"
+          },
+          "summary": {
+            "en": "In collaboration with University of Michigan",
+            "it": "In collaborazione con l'università del Michigan"
+          },
+          "date": "",
+          "credentialUrl": "assets/certificates/User Experience (UX) Research and Design Certificate.pdf",
+          "skills": []
+        }
+      ]
+    },
+    {
+      "id": "google",
+      "name": {
+        "en": "Google",
+        "it": "Google"
+      },
+      "logo": "assets/basics/logo-google.svg",
+      "url": "",
+      "items": [
+        {
+          "id": "GOO-001",
+          "kind": "",
+          "title": {
+            "en": "Excellence in Digital",
+            "it": "Eccellenze in Digitale"
+          },
+          "summary": {
+            "en": "A project promoted by Unioncamere in collaboration with Google.org with the shared goal of promoting the digitalization of Made in Italy businesses and production chains to increase their competitiveness in domestic and international markets.",
+            "it": "Un progetto promosso da Unioncamere in collaborazione con Google.org con il comune intento di favorire la digitalizzazione delle imprese e delle filiere produttive del Made in Italy per accrescerne la competitività sui mercati nazionali ed esteri."
+          },
+          "date": "",
+          "credentialUrl": "assets/certificates/Eccellenze in digitale - Certificato.pdf",
+          "skills": []
         }
       ]
     }

@@ -151,7 +151,7 @@ function renderCards() {
       const status = item.status ?? "";
       const statusText = status ? t(`status.${status}`) : "";
       return `
-        <button class="card" type="button" data-id="${item.id}">
+        <button id="${item.id}" class="card" type="button" data-id="${item.id}">
           <div class="thumb">
             ${src ? `<img src="${src}" alt="">` : `<div class="thumb-fallback">◈</div>`}
           </div>
@@ -169,6 +169,21 @@ function renderCards() {
     .join("");
 }
 
+function syncHashTarget() {
+  const hash = window.location.hash.replace(/^#/, "");
+  if (!hash) return;
+
+  const target = document.getElementById(hash) ?? document.querySelector(`[data-id="${CSS.escape(hash)}"]`);
+  if (!target) return;
+
+  requestAnimationFrame(() => {
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+    if (target.matches("[data-id]")) {
+      openProject(target.dataset.id);
+    }
+  });
+}
+
 function renderCount() {
   const n = projects.length;
   countEl.textContent = t(n === 1 ? "hero.countOne" : "hero.countMany", { n });
@@ -184,6 +199,7 @@ function applyChrome() {
   renderCount();
   renderFilters();
   renderCards();
+  syncHashTarget();
   if (openProjectId && modal.open) openProject(openProjectId);
 }
 
@@ -251,7 +267,10 @@ filtersEl.addEventListener("click", (event) => {
   activeTag = button.dataset.tag;
   renderFilters();
   renderCards();
+  syncHashTarget();
 });
+
+window.addEventListener("hashchange", syncHashTarget);
 
 grid.addEventListener("click", (event) => {
   const card = event.target.closest("[data-id]");

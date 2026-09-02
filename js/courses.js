@@ -45,6 +45,26 @@ function compareDateDesc(a, b) {
   return String(b.date ?? "").localeCompare(String(a.date ?? ""));
 }
 
+function normalizeCredentialUrl(value) {
+  if (!value || typeof value !== "string") return "";
+
+  const trimmed = value.trim();
+  if (!trimmed) return "";
+
+  const isLikelyLocalFile = /\.(pdf|png|jpe?g|webp|svg)(?:[?#].*)?$/i.test(trimmed)
+    || /(?:^|\/)?assets\/certificates\//i.test(trimmed);
+
+  if (!/^([a-z]+:)?\/\//i.test(trimmed) && !/^[a-z]+:/i.test(trimmed) && isLikelyLocalFile) {
+    try {
+      return new URL(trimmed, window.location.href).href;
+    } catch {
+      return trimmed;
+    }
+  }
+
+  return trimmed;
+}
+
 function allItems() {
   return issuers.flatMap((issuer) => issuer.items ?? []);
 }
@@ -68,6 +88,18 @@ function renderLangSwitch() {
 function renderCount() {
   const n = allItems().length;
   countEl.textContent = t(n === 1 ? "courses.countOne" : "courses.countMany", { n });
+}
+
+function syncHashTarget() {
+  const hash = window.location.hash.replace(/^#/, "");
+  if (!hash) return;
+
+  const target = document.getElementById(hash) || document.querySelector(`a[name="${CSS.escape(hash)}"]`);
+  if (!target) return;
+
+  requestAnimationFrame(() => {
+    target.scrollIntoView({ behavior: "smooth", block: "start" });
+  });
 }
 
 function renderIssuers() {
@@ -101,8 +133,9 @@ function renderIssuers() {
                 const skills = (item.skills ?? [])
                   .map((tag) => `<span class="tag">${tag}</span>`)
                   .join("");
-                const credential = item.credentialUrl
-                  ? `<a class="btn primary" href="${item.credentialUrl}" target="_blank" rel="noopener noreferrer">${t("courses.credential")}</a>`
+                const credentialUrl = normalizeCredentialUrl(item.credentialUrl);
+                const credential = credentialUrl
+                  ? `<a class="btn primary" href="${credentialUrl}" target="_blank" rel="noopener noreferrer">${t("courses.credential")}</a>`
                   : "";
                 const summary = pick(item.summary, locale);
 
@@ -147,6 +180,7 @@ function applyChrome() {
   renderLangSwitch();
   renderCount();
   renderIssuers();
+  syncHashTarget();
 }
 
 async function setLocale(next) {
@@ -162,6 +196,8 @@ langSwitch.addEventListener("click", (event) => {
   if (!button) return;
   setLocale(button.dataset.lang);
 });
+
+window.addEventListener("hashchange", syncHashTarget);
 
 const [loadedMessages, data] = await Promise.all([
   loadMessages(locale),
