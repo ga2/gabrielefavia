@@ -11,15 +11,14 @@
         "it": "Un semplice sistema che integra open data realtime della società di trasporto pubblico barese."
       },
       "description": {
-        "en": "Replace this sample with a real experiment. The card shows a GIF, a live page link and files on the repo.",
-        "it": "Sostituisci questo esempio con un esperimento vero. La scheda mostra una GIF, un link alla pagina live e file sul repo."
+        "en": "",
+        "it": ""
       },
       "tags": ["IoT", "transportation", "ITS"],
       "date": "2026-09",
       "status": "done",
       "links": {
-        "demo": "https://example.com",
-        "repo": "https://github.com/gafavia"
+        "demo": "https://bustracker-pxw2.onrender.com/",
       },
       "files": [
         {
@@ -28,12 +27,12 @@
             "en": "source",
             "it": "sorgente"
           },
-          "url": "https://github.com/gafavia"
+          "url": "https://github.com/ga2"
         },
         {
           "label": "README.md",
           "kind": "docs",
-          "url": "https://github.com/gafavia"
+          "url": "https://github.com/ga2"
         }
       ],
       "media": {
