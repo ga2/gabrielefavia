@@ -238,6 +238,21 @@
           "date": "",
           "credentialUrl": "https://www.udemy.com/certificate/UC-3d9b4aae-2574-4e6e-b57a-e7ad05a79aeb/",
           "skills": []
+        },
+        {
+          "id": "UDM-011",
+          "kind": "",
+          "title": {
+            "en": "The Ultimate BPMN 2.0 Masterclass: Design Real Processes",
+            "it": "La Masterclass definitiva su BPMN 2.0: Progettare processi reali"
+          },
+          "summary": {
+            "en": "",
+            "it": ""
+          },
+          "date": "",
+          "credentialUrl": "https://www.udemy.com/certificate/UC-2b06e428-2638-409e-8156-2b343d90eb26/",
+          "skills": []
         }
       ]
     },
